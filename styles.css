@@ -87,3 +87,24 @@ footer.site li{margin-bottom:.4em}
 @media(max-width:640px){
   .twrap table.price{min-width:560px}
 }
+
+/* === Premium pass (Dec 23, 2026) — presentation only === */
+body{text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+::selection{background:rgba(234,88,12,.22)}
+h1,h2{text-wrap:balance}
+.btn{box-shadow:0 8px 20px -8px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.25);transition:transform .2s ease,box-shadow .2s ease,filter .2s ease}
+.btn:hover{transform:translateY(-1px);box-shadow:0 12px 26px -8px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.25)}
+.btn:active{transform:translateY(0)}
+.btn.ghost{box-shadow:none}
+header.site{box-shadow:0 1px 10px rgba(0,0,0,.07)}
+.hero{background:radial-gradient(900px 480px at 88% -10%,rgba(255,255,255,.12),rgba(255,255,255,0) 55%),linear-gradient(135deg,var(--dark),var(--primary))}
+.card{box-shadow:0 1px 2px rgba(12,30,20,.05),0 12px 28px -12px rgba(12,30,20,.12);transition:transform .2s ease,box-shadow .2s ease}
+.card:hover{transform:translateY(-2px);box-shadow:0 2px 4px rgba(12,30,20,.05),0 18px 36px -12px rgba(12,30,20,.18)}
+form.q input:focus,form.q select:focus,form.q textarea:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(20,83,45,.15);outline:none}
+main.legal-doc{background:var(--soft);padding:46px 0 64px}
+main.legal-doc .wrap{background:#fff;border:1px solid var(--line);border-radius:16px;padding:46px 50px;box-shadow:0 1px 2px rgba(12,30,20,.04),0 24px 48px -24px rgba(12,30,20,.16);max-width:840px}
+main.legal-doc h2{border-top:1px solid var(--line);padding-top:24px;margin-top:38px}
+main.legal-doc p,main.legal-doc li{line-height:1.75}
+main.legal-doc blockquote{border-left:3px solid var(--accent);background:var(--soft);border-radius:0 10px 10px 0;padding:12px 18px;margin:16px 0}
+@media(max-width:640px){main.legal-doc .wrap{padding:30px 20px;border-radius:12px}main.legal-doc{padding:26px 0 44px}}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{transition-duration:.01ms !important}}
