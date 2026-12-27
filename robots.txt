@@ -33,3 +33,9 @@ User-agent: *
 Allow: /
 
 Sitemap: https://princetondumpsters.com/sitemap.xml
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
