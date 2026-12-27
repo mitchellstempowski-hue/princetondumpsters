@@ -17,57 +17,59 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Princeton Dumpsters",
-  "url": "https://princetondumpsters.com/",
-  "telephone": "+1-469-936-1865",
-  "priceRange": "$$",
-  "description": "Roll-off dumpster rental service for Princeton, McKinney, Melissa, Anna, Farmersville and Greenville, Texas. We coordinate delivery, pickup and disposal with independent local hauling partners along the US-380 corridor.",
-  "areaServed": [
+  "@graph": [
     {
-      "@type": "City",
-      "name": "Princeton, TX"
+      "@type": "LocalBusiness",
+      "name": "Princeton Dumpsters",
+      "url": "https://princetondumpsters.com/",
+      "telephone": "+1-469-936-1865",
+      "priceRange": "$$",
+      "description": "Roll-off dumpster rental service for Princeton, McKinney, Melissa, Anna, Farmersville and Greenville, Texas. We coordinate delivery, pickup and disposal with independent local hauling partners along the US-380 corridor.",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Princeton, TX"
+        },
+        {
+          "@type": "City",
+          "name": "McKinney, TX"
+        },
+        {
+          "@type": "City",
+          "name": "Melissa, TX"
+        },
+        {
+          "@type": "City",
+          "name": "Anna, TX"
+        },
+        {
+          "@type": "City",
+          "name": "Farmersville, TX"
+        },
+        {
+          "@type": "City",
+          "name": "Greenville, TX"
+        }
+      ]
     },
     {
-      "@type": "City",
-      "name": "McKinney, TX"
-    },
-    {
-      "@type": "City",
-      "name": "Melissa, TX"
-    },
-    {
-      "@type": "City",
-      "name": "Anna, TX"
-    },
-    {
-      "@type": "City",
-      "name": "Farmersville, TX"
-    },
-    {
-      "@type": "City",
-      "name": "Greenville, TX"
+      "@type": "Service",
+      "serviceType": "Roll-off dumpster rental",
+      "provider": {
+        "@type": "LocalBusiness",
+        "name": "Princeton Dumpsters",
+        "telephone": "+1-469-936-1865"
+      },
+      "url": "https://princetondumpsters.com/",
+      "areaServed": {
+        "@type": "City",
+        "name": "Anna, TX"
+      }
     }
   ]
 }
 </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Service",
-  "serviceType": "Roll-off dumpster rental",
-  "provider": {
-    "@type": "LocalBusiness",
-    "name": "Princeton Dumpsters",
-    "telephone": "+1-469-936-1865"
-  },
-  "url": "https://princetondumpsters.com/",
-  "areaServed": {
-    "@type": "City",
-    "name": "Anna, TX"
-  }
-}
-</script>
+
 </head>
 <body>
 <header class="site"><div class="wrap hd">
