@@ -21,3 +21,7 @@ Princeton Dumpsters coordinates delivery, pickup and disposal with independent l
 - [Anna, TX](https://princetondumpsters.com/service-areas/anna.html)
 - [Farmersville, TX](https://princetondumpsters.com/service-areas/farmersville.html)
 - [Greenville, TX](https://princetondumpsters.com/service-areas/greenville.html)
+
+## Full content
+
+- [Full site content (llms-full.txt)](https://princetondumpsters.com/llms-full.txt): the complete text of every page on this site, for AI crawlers and search engines.
